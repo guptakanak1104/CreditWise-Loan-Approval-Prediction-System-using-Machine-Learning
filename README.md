@@ -50,7 +50,3 @@ The models were evaluated using the following metrics:
 - Confusion Matrix
 
 Based on the precision comparison in the notebook, Gaussian Naive Bayes was identified as the best-performing model.
-
-
-
-B.Tech – Computer Science and Information Technology
